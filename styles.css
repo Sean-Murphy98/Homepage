@@ -39,7 +39,7 @@ header {
   border-right: none;
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-  min-height: 400px;
+  min-height: 350px;
   max-width: 600px;
   background-image: url("./images/placeholder-portrait.jpg");
   background-size: cover;
@@ -85,6 +85,39 @@ header {
   height: 50px;
   width: 50px;
   object-fit: cover;
+}
+
+section {
+  margin: 50px;
+  padding-left: 10px;
+}
+
+.projects {
+  display: grid;
+  max-width: 100%;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 50px;
+}
+
+.project {
+  min-width: 100px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  box-shadow: 1px 6px 8px rgba(0, 0, 0, 0.2);
+}
+
+.project-text {
+  padding: 10px 10px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project img {
+  object-fit: contain;
+  object-position: center;
+  max-height: 250px;
 }
 
 @media (min-width: 601px) and (max-width: 1200px) {
