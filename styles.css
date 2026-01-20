@@ -39,7 +39,7 @@ header {
   border-right: none;
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-  height: 400px;
+  min-height: 400px;
   max-width: 600px;
   background-image: url("./images/placeholder-portrait.jpg");
   background-size: cover;
@@ -85,4 +85,54 @@ header {
   height: 50px;
   width: 50px;
   object-fit: cover;
+}
+
+@media (min-width: 601px) and (max-width: 1200px) {
+  header {
+    position: relative;
+  }
+
+  .profile-picture {
+    position: fixed;
+    min-height: 200px;
+    width: auto;
+    top: 10px;
+    left: 6%;
+    background: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("./images/placeholder-portrait.jpg");
+    background-size: cover;
+    background-position: right;
+    color: white;
+  }
+
+  .intro {
+    background: #f5f5f5;
+    padding: 3rem 2rem 2rem 2rem;
+    margin-left: 150px;
+    overflow: hidden;
+    padding-left: 20%;
+    margin-right: 10%;
+  }
+  .intro h1 {
+    text-align: center;
+  }
+}
+
+@media (min-width: 951px) and (max-width: 1200px) {
+  .profile-picture {
+    left: 17%;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    display: flex;
+    flex-direction: column;
+  }
+  .profile-picture {
+    min-height: 250px;
+  }
 }
