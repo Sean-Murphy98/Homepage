@@ -246,4 +246,25 @@ footer > img {
     display: flex;
     flex-direction: column;
   }
+  footer {
+    background-color: #f0f0f0;
+    width: 100%;
+    max-height: none;
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    padding: 0;
+    gap: 10px;
+  }
+
+  #footer-text {
+    padding-left: 30px;
+  }
+
+  footer > img {
+    width: 100vw;
+    padding: 0;
+    max-height: 400px;
+    object-fit: contain;
+  }
 }
