@@ -112,7 +112,7 @@ section {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin-left: 25px;
+  margin-left: 20px;
 }
 
 .project img {
@@ -123,17 +123,23 @@ section {
 
 .project-header {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 5%;
 }
 
 .project-header h3 {
-  margin-right: 55%;
+  padding-right: 35%;
+  flex: 1;
 }
 
 .project-header .social-icon {
   height: 25px;
-  width: 25px;
+  min-width: 25px;
+}
+
+.project-header .social-icon img {
   object-fit: contain;
+  object-position: center;
 }
 
 footer {
@@ -192,7 +198,7 @@ footer > img {
   }
 
   .profile-picture {
-    position: fixed;
+    position: absolute;
     min-height: 200px;
     width: auto;
     top: 10px;
@@ -200,7 +206,6 @@ footer > img {
     background: #333;
     display: flex;
     align-items: center;
-    justify-content: center;
     background-image: url("./images/placeholder-portrait.jpg");
     background-size: cover;
     background-position: right;
@@ -218,6 +223,9 @@ footer > img {
   .intro h1 {
     text-align: center;
   }
+  .projects {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 @media (min-width: 951px) and (max-width: 1200px) {
@@ -233,5 +241,9 @@ footer > img {
   }
   .profile-picture {
     min-height: 250px;
+  }
+  .projects {
+    display: flex;
+    flex-direction: column;
   }
 }
